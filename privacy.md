@@ -9,7 +9,7 @@
 IterSight(이하 "앱")는 사용자의 개인정보를 수집하지 않습니다.
 
 ### 1. 수집하는 정보
-앱은 개인정보를 수집하지 않으며, 앱에는 개발자의 서버가 없습니다. 회원가입이나 로그인도 없습니다. 앱이 인터넷을 쓰는 경우는 아래 "온라인 검색"뿐입니다. 사용자가 직접 개발자에게 보낸 문의 메일은 아래 "9. 문의"에 따라 처리합니다.
+앱은 개인정보를 수집하지 않으며, 앱에는 개발자의 서버가 없습니다. 회원가입이나 로그인도 없습니다. 앱이 인터넷을 쓰는 경우는 아래 "3. 온라인 검색과 새 버전 확인"뿐입니다. 사용자가 직접 개발자에게 보낸 문의 메일은 아래 "9. 문의"에 따라 처리합니다.
 
 ### 2. 기기에 저장되는 정보
 사용자가 입력한 작품 정보(제목, 저자·감독·작가·작곡가, 표지·포스터 이미지), 회차와 관람 정보(캐스트·좌석·공연장), 감상 기록과 덧붙임은 사용자의 기기 안에만 저장됩니다. 개발자는 이 정보에 접근할 수 없습니다.
@@ -24,14 +24,18 @@ IterSight(이하 "앱")는 사용자의 개인정보를 수집하지 않습니�
 
 알림을 켜면 앱이 기기 안의 기록을 바탕으로 기기에서 알림을 예약합니다(예: 회차를 마치고 기록을 남기지 않았을 때). 알림을 위해 기록을 기기 밖으로 보내지 않으며, 개발자의 서버나 푸시 서비스를 쓰지 않습니다. 알림에는 작품 제목이 보일 수 있고, 감상 기록과 질문 내용은 들어가지 않습니다. 잠금 화면에 알림 내용을 보일지는 기기의 알림 설정에서 정할 수 있고, 알림은 앱의 설정이나 기기의 설정에서 끌 수 있습니다.
 
-### 3. 온라인 검색
+### 3. 온라인 검색과 새 버전 확인
 작품을 추가하거나 고칠 때 사용자가 책·영화·공연 검색을 사용하면, 그때만 앱이 다음 서비스에 접속합니다.
 
 - **책**: 입력한 검색어(제목 또는 저자)가 Internet Archive가 운영하는 [Open Library](https://openlibrary.org)와 Wikimedia 재단이 운영하는 [Wikidata](https://www.wikidata.org)로 전송됩니다. ISBN으로 검색하면 ISBN은 Open Library로만 전송됩니다.
 - **영화·드라마, 공연**: 입력한 검색어가 Wikimedia 재단이 운영하는 [Wikidata](https://www.wikidata.org)로 전송됩니다.
 - 책 검색 결과의 표지 이미지는 Open Library 서버에서 내려받습니다. 검색 결과를 고르면 그 표지를 한 번 더 내려받아 작품의 표지로 기기에 저장합니다.
 
-이때 각 서비스는 일반적인 인터넷 접속과 마찬가지로 기기의 IP 주소를 알 수 있으며, 각자의 개인정보 정책([Internet Archive](https://archive.org/about/terms), [Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy))에 따라 처리합니다. 감상 기록, 덧붙임 등 앱에 저장된 내용은 전송되지 않습니다. 검색을 사용하지 않으면 앱은 인터넷에 접속하지 않습니다.
+이때 각 서비스는 일반적인 인터넷 접속과 마찬가지로 기기의 IP 주소를 알 수 있으며, 각자의 개인정보 정책([Internet Archive](https://archive.org/about/terms), [Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy))에 따라 처리합니다. 감상 기록, 덧붙임 등 앱에 저장된 내용은 전송되지 않습니다.
+
+**새 버전 확인**: 앱은 하루에 한 번쯤 개발자가 GitHub Pages(GitHub, Inc. 운영)에 올려 둔 파일 하나를 내려받아, 스토어에 새 버전이 나왔는지 확인합니다. 이 요청에는 사용자의 정보나 기록이 담기지 않습니다. GitHub는 일반적인 인터넷 접속과 마찬가지로 기기의 IP 주소를 알 수 있으며, [GitHub의 개인정보 정책](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)에 따라 처리합니다. 새 버전이 있으면 업데이트를 권하고, "업데이트"를 누르면 스토어의 앱 페이지를 엽니다.
+
+검색과 새 버전 확인 말고는 앱이 인터넷에 접속하지 않습니다.
 
 ### 4. 백업
 - **백업 파일**: 사용자가 "백업 파일 저장"을 선택하면, 기록과 표지·포스터 이미지가 담긴 파일이 사용자가 고른 위치(기기 저장소, 클라우드 드라이브 등)에 저장됩니다. 이 파일은 사용자가 관리하며 개발자에게 전송되지 않습니다.
@@ -63,7 +67,7 @@ JYU Studio · itersight.support@gmail.com
 IterSight ("the app") does not collect your personal information.
 
 ### 1. Information we collect
-The app does not collect any personal information, and it has no developer-run server. There is no sign-up or login. The only time the app uses the internet is for "Online search" below. Emails you choose to send the developer are handled as described in "Contact" below.
+The app does not collect any personal information, and it has no developer-run server. There is no sign-up or login. The app uses the internet only as described in "3. Online search and update check" below. Emails you choose to send the developer are handled as described in "Contact" below.
 
 ### 2. Information stored on your device
 The titles, authors, directors, writers or composers, cover and poster images, readings and viewings (with the cast, seat and venue of a show), notes, and follow-ups you enter are stored only on your device. The developer has no access to them.
@@ -78,14 +82,18 @@ The same goes for an iteration card made from one reading or viewing: it holds o
 
 If you allow notifications, the app schedules them on your device from the records stored there (for example, when you finish a reading or viewing without writing a note). Nothing is sent off the device for them, and no developer server or push service is used. A notification may show the title's name, never your notes or questions. Whether notifications show their content on the lock screen is up to your device's notification settings, and you can turn them off in the app's settings or the device's.
 
-### 3. Online search
+### 3. Online search and update check
 When you use book, movie or performance search while adding or editing a title, and only then, the app contacts these services:
 
 - **Books**: the words you search for (a title or author) are sent to [Open Library](https://openlibrary.org), run by the Internet Archive, and to [Wikidata](https://www.wikidata.org), run by the Wikimedia Foundation. If you search by ISBN, the ISBN is sent only to Open Library.
 - **Movies, TV series and performances**: the words you search for are sent to [Wikidata](https://www.wikidata.org), run by the Wikimedia Foundation.
 - Book covers in the results are downloaded from Open Library's servers. When you pick a result, its cover is downloaded again and stored on your device as the title's cover.
 
-Like any internet connection, these services can see your device's IP address, and they handle it under their own privacy policies ([Internet Archive](https://archive.org/about/terms), [Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)). Your notes, follow-ups, and anything else stored in the app are never sent. If you don't use search, the app doesn't connect to the internet.
+Like any internet connection, these services can see your device's IP address, and they handle it under their own privacy policies ([Internet Archive](https://archive.org/about/terms), [Wikimedia](https://foundation.wikimedia.org/wiki/Policy:Privacy_policy)). Your notes, follow-ups, and anything else stored in the app are never sent.
+
+**Update check**: About once a day, the app downloads a file the developer keeps on GitHub Pages (run by GitHub, Inc.) to see whether a new version is in the store. Nothing about you or your records goes with this request. Like any internet connection, GitHub can see your device's IP address, and handles it under [GitHub's privacy statement](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement). If there's a new version, the app suggests updating, and "Update" opens the app's page in the store.
+
+Apart from search and the update check, the app doesn't connect to the internet.
 
 ### 4. Backups
 - **Backup files**: When you choose "Save backup file", a file containing your records and cover and poster images is saved to the location you pick (device storage, a cloud drive, and so on). You control this file; it is never sent to the developer.

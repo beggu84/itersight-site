@@ -12,7 +12,7 @@ IterSight는 책, 영화, 공연을 다시 만날 때마다 감상을 남기고,
 ### 자주 묻는 질문
 
 #### 기록은 어디에 저장되나요?
-내 기기에만 저장됩니다. 회원가입이 없고, 앱이 기록을 기기 밖으로 보내지 않습니다. 인터넷은 책·영화·공연을 검색할 때만 씁니다. 자세한 내용은 [개인정보처리방침](privacy)을 보세요.
+내 기기에만 저장됩니다. 회원가입이 없고, 앱이 기록을 기기 밖으로 보내지 않습니다. 인터넷은 책·영화·공연을 검색할 때와, 하루에 한 번쯤 새 버전이 나왔는지 확인할 때만 씁니다. 자세한 내용은 [개인정보처리방침](privacy)을 보세요.
 
 #### 폰을 바꾸면 기록을 옮길 수 있나요?
 **설정 → 백업 및 복원**에서 **백업 파일 저장**을 눌러 기록과 표지를 파일 하나로 저장하고, 클라우드 드라이브나 메일처럼 기기 밖에 보관하세요. 새 기기에서 **백업 파일 불러오기**로 그 파일을 열면 됩니다. 불러올 때 이미 있는 기록은 바뀌지 않고 없는 기록만 더해집니다. 앱을 지우면 기기의 기록도 지워지니, 지우기 전에 꼭 백업해 두세요.
@@ -44,7 +44,7 @@ For questions, ideas or problems, email **itersight.support@gmail.com**. In the 
 ### Frequently asked questions
 
 #### Where are my notes stored?
-Only on your device. There is no sign-up, and the app doesn't send your notes anywhere. The internet is used only when you search for a book, movie or show. See the [privacy policy](privacy) for details.
+Only on your device. There is no sign-up, and the app doesn't send your notes anywhere. The internet is used only when you search for a book, movie or show, and about once a day to check for a new version of the app. See the [privacy policy](privacy) for details.
 
 #### Can I move my notes to a new phone?
 In **Settings → Backup & restore**, tap **Save backup file** to save your notes and covers to a single file, and keep it off the device, in a cloud drive or your email. On the new device, open it with **Open backup file**. Restoring never changes the notes you already have; it only adds the ones that are missing. Uninstalling the app deletes the notes on the device, so back up first.
